@@ -85,6 +85,3 @@ http://my-static-website-nikhil.s3-website-us-east-1.amazonaws.com
 | 4️⃣  | Make public             | 🔓    |
 | 5️⃣  | Optional domain & HTTPS | 🌐🔒  |
 
----
-
-Do you want me to do that next?
